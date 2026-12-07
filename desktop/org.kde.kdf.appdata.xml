@@ -51,6 +51,7 @@
   <name xml:lang="tr">KDiskFree</name>
   <name xml:lang="ug">KDiskFree دىسكا بوشلۇقى كۆرگۈچ</name>
   <name xml:lang="uk">KDiskFree</name>
+  <name xml:lang="uz">KDiskFree</name>
   <name xml:lang="zh-CN">KDiskFree 磁盘占用查看器</name>
   <name xml:lang="zh-TW">KDiskFree</name>
   <summary>View Disk Usage</summary>
@@ -97,6 +98,7 @@
   <summary xml:lang="tr">Disk Kullanımı Görüntüleyicisi</summary>
   <summary xml:lang="ug">دىسكىنىڭ ئىشلىتىلىشىنى كۆرسىتىدۇ</summary>
   <summary xml:lang="uk">Перегляд використання диска</summary>
+  <summary xml:lang="uz">Diskdan foydalanişni köriş</summary>
   <summary xml:lang="zh-CN">查看磁盘使用率</summary>
   <summary xml:lang="zh-TW">檢視磁碟用量</summary>
   <description>
@@ -146,6 +148,7 @@
     <p xml:lang="tr">KDiskFree, kullanılabilir aygıtları (sabit disk bölüntüleri, disket ve CD sürücüler vb.) sığaları, boş alan, tür ve bağlanma noktaları gibi bilgiler ile listeler. Ayrıca sürücüleri bağlayıp çıkarmanızı ve bir dosya yöneticisinde görüntülemenizi sağlar.</p>
     <p xml:lang="ug">KDiskFree ئىشلەتكىلى بولىدىغان ھۆججەت ئۈسكۈنىسى (قاتتىق دىسكا رايونى، يۇمشاق دىسكا ۋە CD قوزغاتقۇچ يەنى نۇر دىسكا قوزغاتقۇچ قاتارلىق) نىڭ ئومۇمىي سىغىمى، ئىشلىتىلىشچان بوشلۇقى، ھۆججەت سىستېما تۈرى ۋە ئېگەرلەش نۇقتىسىنى كۆرسىتىدۇ. قوزغاتقۇچنى ئېگەرلەپ ۋە ئېگەرسىزلەپ شۇنداقلا ئۇنىڭدىكى مەزمۇننى ھۆججەت باشقۇرغۇچتا كۆرسىتەلەيدۇ.</p>
     <p xml:lang="uk">KDiskFree показує список доступних файлових пристроїв (розділів жорсткого диска, пристроїв читання гнучких дисків, компакт-дисків, флеш-карток USB тощо), а також інформацію щодо їх місткості, вільного місця, типу і точки монтування. Ця програма також надає вам можливість монтувати, демонтувати пристрої і переглядати їх вміст у програмі для роботи з файлами.</p>
+    <p xml:lang="uz">KDiskFree mavjud fayl qurilmalarini (qattiq disk qismlari, disketa va CD-disk yurituvçilar va hokazo) ularning siğimi, böş joyi, turi va ulaniş nuqtasi haqidagi maʼlumotlar bilan birga körsatadi. Şuningdek, u disklarni ulaş va uziş hamda ularni fayl menejerida köriş imkonini beradi.</p>
     <p xml:lang="zh-CN">KDiskFree 可以显示所有可用的文件设备 (硬盘分区、软盘和 CD 驱动器等)，并显示它们的总容量、可用空间、文件系统类型和挂载点。您还可以通过它挂载/卸载驱动器，并在文件管理器中查看它们。</p>
     <p xml:lang="zh-TW">KDiskFree 會顯示可用的檔案裝置（硬碟分割區、軟碟、CD 等等）以及它們的大小、剩餘空間、類型與掛載點。它也讓您可以掛載或卸載磁碟，或是在檔案管理員裡檢視它們。</p>
   </description>
@@ -202,6 +205,7 @@
       <caption xml:lang="tr">KDiskFree ana penceresi</caption>
       <caption xml:lang="ug">KDiskFree ئاساسىي كۆزنىكى</caption>
       <caption xml:lang="uk">Головне вікно KDiskFree</caption>
+      <caption xml:lang="uz">KDiskFree asosiy oynasi</caption>
       <caption xml:lang="zh-CN">KDiskFree 主窗口</caption>
       <caption xml:lang="zh-TW">KDiskFree 主視窗</caption>
       <image>https://cdn.kde.org/screenshots/kdf/kdf.png</image>
