@@ -1,35 +1,35 @@
 # translation of kdf.po to Uzbek
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2004, 2006.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kdf\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:55+0000\n"
-"PO-Revision-Date: 2006-01-15 01:25+0100\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.10.2\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Mashrab Quvatov"
+msgstr "Mashrab Quvatov, Mirzobek Idiyev"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "kmashrab@uni-bremen.de"
+msgstr "kmashrab@uni-bremen.de, idiyevmh@gmail.com"
 
 #: src/disklist.cpp:274
-#, fuzzy, kde-format
-#| msgid "could not execute [%s]"
+#, kde-format
 msgid "could not execute [%1]"
-msgstr "%s buyrugʻini bajarib boʻlmadi"
+msgstr "[%1] ni bajarib bölmadi"
 
 #: src/disks.cpp:249
 #, kde-format
@@ -37,17 +37,19 @@ msgid ""
 "Called: %1\n"
 "\n"
 msgstr ""
+"Çaqirildi: %1\n"
+"\n"
 
 #: src/disks.cpp:269
 #, kde-format
 msgid "could not execute %1"
-msgstr "%1 buyrugʻini bajarib boʻlmadi"
+msgstr "%1 ni bajarib bölmadi"
 
 #: src/kdf.cpp:28
 #, kde-format
 msgctxt "Update action"
 msgid "&Update"
-msgstr ""
+msgstr "&Yangilaş"
 
 #: src/kdf.cpp:50
 #, kde-format
@@ -57,398 +59,358 @@ msgstr "KDiskFree"
 #: src/kdf.cpp:52
 #, kde-format
 msgid "KDE free disk space utility"
-msgstr ""
+msgstr "KDE böş disk maydoni vositasi"
 
 #: src/kdf.cpp:54
 #, kde-format
 msgid "(c) 1998-2001, Michael Kropfberger"
-msgstr ""
+msgstr "(c) 1998-2001, Michael Kropfberger"
 
 #: src/kdf.cpp:59 src/kwikdisk.cpp:293
 #, kde-format
 msgctxt "@info:credit"
 msgid "Michael Kropfberger"
-msgstr ""
+msgstr "Michael Kropfberger"
 
 #: src/kdfconfig.cpp:30
-#, fuzzy, kde-format
-#| msgid "Icon"
+#, kde-format
 msgctxt "TODO"
 msgid "Icon"
-msgstr "Nishoncha"
+msgstr "Belgi"
 
 #: src/kdfconfig.cpp:31 src/kdfwidget.cpp:57
-#, fuzzy, kde-format
-#| msgid "Device"
+#, kde-format
 msgctxt "Device of the storage"
 msgid "Device"
-msgstr "Uskuna"
+msgstr "Qurilma"
 
 #: src/kdfconfig.cpp:32 src/kdfwidget.cpp:58
-#, fuzzy, kde-format
-#| msgid "Type"
+#, kde-format
 msgctxt "Filesystem on storage"
 msgid "Type"
 msgstr "Turi"
 
 #: src/kdfconfig.cpp:33 src/kdfwidget.cpp:59
-#, fuzzy, kde-format
-#| msgid "Size"
+#, kde-format
 msgctxt "Total size of the storage"
 msgid "Size"
-msgstr "Hajmi"
+msgstr "Ölçami"
 
 #: src/kdfconfig.cpp:34
-#, fuzzy, kde-format
-#| msgid "Mount Point"
+#, kde-format
 msgctxt "Mount point of the storage"
 msgid "Mount Point"
-msgstr "Ulash nuqtasi"
+msgstr "Ulaniş nuqtasi"
 
 #: src/kdfconfig.cpp:35 src/kdfwidget.cpp:61
-#, fuzzy, kde-format
-#| msgid "Free"
+#, kde-format
 msgctxt "Free space in storage"
 msgid "Free"
-msgstr "Boʻsh"
+msgstr "Böş"
 
 #: src/kdfconfig.cpp:36 src/kdfwidget.cpp:62
-#, fuzzy, kde-format
-#| msgid "Full %"
+#, kde-format
 msgctxt "Used storage space in %"
 msgid "Full %"
-msgstr "Band %"
+msgstr "Töla %"
 
 #: src/kdfconfig.cpp:37 src/kdfwidget.cpp:63
-#, fuzzy, kde-format
-#| msgid "Usage"
+#, kde-format
 msgctxt "Usage graphical bar"
 msgid "Usage"
-msgstr "Foydalanilgan"
+msgstr "Foydalaniş"
 
 #: src/kdfconfig.cpp:57 src/kdfconfig.cpp:164
 #, kde-format
 msgctxt "Visible items on device information columns (enable|disable)"
 msgid "visible"
-msgstr ""
+msgstr "körinadigan"
 
 #: src/kdfconfig.cpp:145
 #, kde-format
 msgctxt "Are items on device information columns visible?"
 msgid "visible"
-msgstr ""
+msgstr "körinadigan"
 
 #: src/kdfconfig.cpp:146
 #, kde-format
 msgctxt "Are items on device information columns hidden?"
 msgid "hidden"
-msgstr ""
+msgstr "yaşirilgan"
 
 #: src/kdfconfig.cpp:180
 #, kde-format
 msgctxt "Device information item is hidden"
 msgid "hidden"
-msgstr ""
+msgstr "yaşirilgan"
 
 #: src/kdfconfig.cpp:180
 #, kde-format
 msgctxt "Device information item is visible"
 msgid "visible"
-msgstr ""
+msgstr "körinadigan"
 
 #. i18n: ectx: property (text), widget (QLabel, updateLabel)
 #: src/kdfconfig.ui:35
 #, kde-format
 msgid "Update frequency:"
-msgstr ""
+msgstr "Yangilaniş davriyligi:"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, m_updateSpinBox)
 #: src/kdfconfig.ui:42
 #, kde-format
 msgid " sec"
-msgstr ""
+msgstr " soniya"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mOpenMountCheck)
 #: src/kdfconfig.ui:55
 #, kde-format
 msgid "Open file manager automatically on mount"
-msgstr ""
+msgstr "Ulanganda fayl menejerini avtomatik oçiş"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mPopupFullCheck)
 #: src/kdfconfig.ui:62
 #, kde-format
 msgid "Pop up a window when a disk gets critically full"
-msgstr ""
+msgstr "Disk juda tölib ketganda oyna çiqariş"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mSystemFileManagerCheck)
 #: src/kdfconfig.ui:69
 #, kde-format
 msgid "Use system default file manager"
-msgstr ""
+msgstr "Tizimning standart fayl menejeridan foydalaniş"
 
 #. i18n: ectx: property (text), widget (QLabel, fileManagerEdit)
 #: src/kdfconfig.ui:76
 #, no-c-format, kde-format
 msgid "File manager (e.g. konsole -e mc %m):"
-msgstr "Fayl boshqaruvchisi (m-n konsole -e mc %m):"
+msgstr "Fayl menejeri (masalan, konsole -e mc %m):"
 
 #. i18n: ectx: property (text), widget (QLabel, mFlatpakLabel)
 #: src/kdfconfig.ui:94
 #, kde-format
 msgid "Custom file manager not supported when running as Flatpak."
-msgstr ""
+msgstr "Flatpak sifatida işlaganda maxsus fayl menejeri qöllab-quvvatlanmaydi."
 
 #: src/kdfitemdelegate.cpp:28 src/kdfwidget.cpp:276
 #, kde-format
 msgctxt "Disk percentage"
 msgid "%1%"
-msgstr ""
+msgstr "%1%"
 
 #. i18n: ectx: Menu (file)
 #: src/kdfui.rc:5
 #, kde-format
 msgid "&File"
-msgstr ""
+msgstr "&Fayl"
 
 #: src/kdfwidget.cpp:60
-#, fuzzy, kde-format
-#| msgid "Mount Point"
+#, kde-format
 msgctxt "Mount point of storage"
 msgid "Mount Point"
-msgstr "Ulash nuqtasi"
+msgstr "Ulaniş nuqtasi"
 
 #: src/kdfwidget.cpp:279 src/kdfwidget.cpp:280
 #, kde-format
 msgid "N/A"
-msgstr ""
+msgstr "N/A"
 
 #: src/kdfwidget.cpp:334 src/kwikdisk.cpp:245
 #, kde-format
 msgid "Device [%1] on [%2] is critically full."
-msgstr ""
+msgstr "[%2] dagi [%1] qurilmasi juda tölib ketgan."
 
 #: src/kdfwidget.cpp:335
 #, kde-format
 msgctxt "Warning device getting critically full"
 msgid "Warning"
-msgstr ""
+msgstr "Ogohlantiriş"
 
 #: src/kdfwidget.cpp:381
 #, kde-format
 msgid "Mount Device"
-msgstr "Uskunani ulash"
+msgstr "Qurilmani ulaş"
 
 #: src/kdfwidget.cpp:382
 #, kde-format
 msgid "Unmount Device"
-msgstr "Uskunani uzish"
+msgstr "Qurilmani uziş"
 
 #: src/kdfwidget.cpp:384
 #, kde-format
 msgid "Open in File Manager"
-msgstr "Fayl boshqaruvchida ochish"
+msgstr "Fayl boşqaruvçisida oçiş"
 
 #: src/kdfwidget.cpp:392
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Explore in %1"
-msgstr ""
+msgstr "%1 da köriş"
 
 #: src/kdfwidget.cpp:406 src/kdfwidget.cpp:409
 #, kde-format
 msgid "MOUNTING"
-msgstr ""
+msgstr "ULANMOQDA"
 
 #: src/kwikdisk.cpp:59 src/kwikdisk.cpp:284
 #, kde-format
 msgid "KwikDisk"
-msgstr ""
+msgstr "KwikDisk"
 
 #: src/kwikdisk.cpp:63
 #, kde-format
 msgid "&Start KDiskFree"
-msgstr ""
+msgstr "KDiskFreeʼni &işga tuşiriş"
 
 #: src/kwikdisk.cpp:65
 #, kde-format
 msgid "&Configure KwikDisk..."
-msgstr "KwikDisk &moslamasi"
+msgstr "KwikDiskʼni &sozlaş..."
 
 #: src/kwikdisk.cpp:168
-#, fuzzy, kde-format
-#| msgid "Unmount"
+#, kde-format
 msgctxt "Unmount the storage device"
 msgid "Unmount"
-msgstr "Uzish"
+msgstr "Ulanişni uziş (unmount)"
 
 #: src/kwikdisk.cpp:168
-#, fuzzy, kde-format
-#| msgid "Mount"
+#, kde-format
 msgctxt "Mount the storage device"
 msgid "Mount"
-msgstr "Ulash"
+msgstr "Ulaş"
 
 #: src/kwikdisk.cpp:191
 #, kde-format
 msgid "You must login as root to mount this disk"
-msgstr "Bu diskni ulash uchun sizga boshqaruvchining imtiyozlari kerak"
+msgstr "Bu diskni ulaş uçun root sifatida kirişingiz kerak"
 
 #: src/kwikdisk.cpp:246
 #, kde-format
 msgctxt "Device is getting critically full"
 msgid "Warning"
-msgstr ""
+msgstr "Ogohlantiriş"
 
 #: src/kwikdisk.cpp:286
 #, kde-format
 msgid "KDE Free disk space utility"
-msgstr ""
+msgstr "KDE böş disk maydoni vositasi"
 
 #: src/kwikdisk.cpp:288
 #, kde-format
 msgid "(C) 2004 Stanislav Karchebny"
-msgstr ""
+msgstr "(C) 2004 Stanislav Karchebny"
 
 #: src/kwikdisk.cpp:293
 #, kde-format
 msgid "Original author"
-msgstr "Birinchi muallif"
+msgstr "Asl muallif"
 
 #: src/kwikdisk.cpp:294
 #, kde-format
 msgctxt "@info:credit"
 msgid "Espen Sand"
-msgstr ""
+msgstr "Espen Sand"
 
 #: src/kwikdisk.cpp:294
 #, kde-format
 msgid "KDE 2 changes"
-msgstr ""
+msgstr "KDE 2 özgarişlari"
 
 #: src/kwikdisk.cpp:295
 #, kde-format
 msgctxt "@info:credit"
 msgid "Stanislav Karchebny"
-msgstr ""
+msgstr "Stanislav Karchebny"
 
 #: src/kwikdisk.cpp:295
 #, kde-format
 msgid "KDE 3 changes"
-msgstr ""
+msgstr "KDE 3 özgarişlari"
 
 #: src/mntconfig.cpp:46 src/mntconfig.cpp:51
 #, kde-format
 msgid "Device"
-msgstr "Uskuna"
+msgstr "Qurilma"
 
 #: src/mntconfig.cpp:46 src/mntconfig.cpp:53
 #, kde-format
 msgid "Mount Point"
-msgstr "Ulash nuqtasi"
+msgstr "Ulaniş nuqtasi"
 
 #: src/mntconfig.cpp:46
 #, kde-format
 msgid "Mount Command"
-msgstr "Ulash buyrugʻi"
+msgstr "Ulaş buyruği"
 
 #: src/mntconfig.cpp:47
 #, kde-format
 msgid "Unmount Command"
-msgstr "Uzish buyrugʻi"
+msgstr "Uziş buyruği"
 
 #: src/mntconfig.cpp:52
-#, fuzzy, kde-format
-#| msgid "None"
+#, kde-format
 msgctxt "No device is selected"
 msgid "None"
-msgstr "Yoʻq"
+msgstr "Yöq"
 
 #: src/mntconfig.cpp:54
-#, fuzzy, kde-format
-#| msgid "None"
+#, kde-format
 msgctxt "No mount point is selected"
 msgid "None"
-msgstr "Yoʻq"
+msgstr "Yöq"
 
 #: src/mntconfig.cpp:220
 #, kde-format
 msgid "Only local files supported."
-msgstr "Faqat lokal fayllar qoʻllangan."
+msgstr "Faqat mahalliy fayllar qöllab-quvvatlanadi."
 
 #: src/mntconfig.cpp:235
 #, kde-format
 msgid "Only local files are currently supported."
-msgstr "Hozircha faqat lokal fayllar qoʻllangan."
+msgstr "Hozirda faqat mahalliy fayllar qöllab-quvvatlanadi."
 
 #. i18n: ectx: property (text), widget (QLabel, iconNameLabel)
 #: src/mntconfig.ui:20
-#, fuzzy, kde-format
-#| msgid "Icon"
+#, kde-format
 msgid "Icon name:"
-msgstr "Nishoncha"
+msgstr "Nişonça nomi:"
 
 #. i18n: ectx: property (text), widget (QLabel, mountLabel)
 #: src/mntconfig.ui:30
-#, fuzzy, kde-format
-#| msgid "Mount Command"
+#, kde-format
 msgid "Mount Command:"
-msgstr "Ulash buyrugʻi"
+msgstr "Ulaş buyruği:"
 
 #. i18n: ectx: property (text), widget (QLabel, umountLabel)
 #: src/mntconfig.ui:40
-#, fuzzy, kde-format
-#| msgid "Unmount Command"
+#, kde-format
 msgid "Unmount Command:"
-msgstr "Uzish buyrugʻi"
+msgstr "Uziş buyruği:"
 
 #. i18n: ectx: property (text), widget (QPushButton, mDefaultIconButton)
 #: src/mntconfig.ui:50
 #, kde-format
 msgid "Default Icon"
-msgstr ""
+msgstr "Standart nişonça"
 
 #. i18n: ectx: property (text), widget (QPushButton, mMountButton)
 #. i18n: ectx: property (text), widget (QPushButton, mUmountButton)
 #: src/mntconfig.ui:57 src/mntconfig.ui:64
-#, fuzzy, kde-format
-#| msgid "Mount Command"
+#, kde-format
 msgid "Get Command..."
-msgstr "Ulash buyrugʻi"
+msgstr "Buyruqni oliş..."
 
 #: src/optiondialog.cpp:18
 #, kde-format
 msgid "Configure"
-msgstr ""
+msgstr "Sozlaş"
 
 #: src/optiondialog.cpp:24
 #, kde-format
 msgid "General Settings"
-msgstr "Umumiy moslamalar"
+msgstr "Umumiy sozlamalar"
 
 #: src/optiondialog.cpp:28
 #, kde-format
 msgid "Mount Commands"
-msgstr "Ulash buyruqlari"
-
-#, fuzzy
-#~| msgid "Mount Command"
-#~ msgid "Mount command:"
-#~ msgstr "Ulash buyrugʻi"
-
-#, fuzzy
-#~| msgid "Unmount Command"
-#~ msgid "Unmount command:"
-#~ msgstr "Uzish buyrugʻi"
-
-#~ msgid ""
-#~ "This filename is not valid: %1\n"
-#~ "It must end with \"_mount\" or \"_unmount\"."
-#~ msgstr ""
-#~ "Faylning nomi haqiqiy emas: %1\n"
-#~ "U \"_mount\" yoki \"_unmount\" bilan tugashi kerak."
-
-#, fuzzy
-#~| msgid "Icon"
-#~ msgctxt "Storage device icon"
-#~ msgid "Icon"
-#~ msgstr "Nishoncha"
+msgstr "Ulaş buyruqlari"
