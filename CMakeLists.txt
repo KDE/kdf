@@ -57,7 +57,6 @@ find_package(KF6 ${KF_MIN_VERSION} REQUIRED
     KIO
     KCMUtils
     Service
-    Notifications
     WidgetsAddons
     XmlGui
     StatusNotifierItem

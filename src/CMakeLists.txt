@@ -96,8 +96,6 @@ add_executable(kwikdisk ${kwikdisk_SRCS})
 target_link_libraries(kwikdisk
     kdfprivate
     Qt::Core
-    KF6::KIOWidgets
-    KF6::Notifications
 )
 
 install(TARGETS kwikdisk  ${KDE_INSTALL_TARGETS_DEFAULT_ARGS} )
