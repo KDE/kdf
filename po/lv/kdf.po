@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: kdf\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:55+0000\n"
-"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -30,7 +30,7 @@ msgstr "Andris Maziks, Rihards Priedītis, Toms Trasūns"
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "andris.m@delfi.lv, RPrieditis@inbox.lv, toms.trasuns@posteo.net"
+msgstr "andris.m@delfi.lv, rprieditis@gmail.com, toms.trasuns@posteo.net"
 
 #: src/disklist.cpp:274
 #, kde-format
@@ -232,7 +232,7 @@ msgstr "Ierīce [%1], kas piemontēta [%2], ir kritiski pilna."
 #, kde-format
 msgctxt "Warning device getting critically full"
 msgid "Warning"
-msgstr "Uzmanību"
+msgstr "Brīdinājums"
 
 #: src/kdfwidget.cpp:381
 #, kde-format
@@ -296,7 +296,7 @@ msgstr "Jums jābūt saknes lietotājam, lai piemontētu šo disku"
 #, kde-format
 msgctxt "Device is getting critically full"
 msgid "Warning"
-msgstr "Uzmanību"
+msgstr "Brīdinājums"
 
 #: src/kwikdisk.cpp:286
 #, kde-format
@@ -416,7 +416,7 @@ msgstr "Konfigurēt"
 #: src/optiondialog.cpp:24
 #, kde-format
 msgid "General Settings"
-msgstr "Pamata iestatījumi"
+msgstr "Vispārīgie iestatījumi"
 
 #: src/optiondialog.cpp:28
 #, kde-format
