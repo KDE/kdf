@@ -42,6 +42,7 @@
         "Description[tr]": "Bağlı aygıtların disk kullanımlarını gösterir",
         "Description[ug]": "ئېگەرلەنگەن ئۈسكۈنىنىڭ دىسكا ئىشلىتىلىشچانلىقىنى كۆرسىتىدۇ",
         "Description[uk]": "Показує ступінь використання змонтованих пристроїв",
+        "Description[uz]": "Ulangan qurilmalarning diskdan foydalanişini körsatadi",
         "Description[zh_CN]": "显示已挂载设备的磁盘使用率",
         "Description[zh_TW]": "顯示已掛載裝置的磁碟用量",
         "Icon": "kdf",
@@ -88,6 +89,7 @@
         "Name[tr]": "Depolama Aygıtları",
         "Name[ug]": "ساقلىغۇچ ئۈسكۈنىسى",
         "Name[uk]": "Пристрої зберігання даних",
+        "Name[uz]": "Saqlovçi qurilmalar",
         "Name[zh_CN]": "存储设备",
         "Name[zh_TW]": "儲存裝置",
         "ServiceTypes": [
