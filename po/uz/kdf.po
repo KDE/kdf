@@ -260,12 +260,12 @@ msgstr "KwikDisk"
 #: src/kwikdisk.cpp:63
 #, kde-format
 msgid "&Start KDiskFree"
-msgstr "KDiskFreeʼni &işga tuşiriş"
+msgstr "KDiskFreeni &işga tuşiriş"
 
 #: src/kwikdisk.cpp:65
 #, kde-format
 msgid "&Configure KwikDisk..."
-msgstr "KwikDiskʼni &sozlaş..."
+msgstr "KwikDiskni &sozlaş..."
 
 #: src/kwikdisk.cpp:168
 #, kde-format
